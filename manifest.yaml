@@ -1,0 +1,113 @@
+schema: 1
+name: sesamex-nx7-fastvit
+chip: NX-7100-D032-L
+bstnnx: bst_ai_tools 2.2.0-a2000l (BSTNNX FP16)
+bsnnrt: 0.13 (board libbsnnrt v1.5.7)
+precision: f16
+input:
+  size:
+  - 256
+  - 256
+  format: RGB
+  mean: 0.485/0.456/0.406
+  scale: 1/256 then (x-mean)/std
+task:
+  description: "FastViT: Apple MA-RepViT hybrid — RepLK/RepConv re-parameterizable kernels + linear self-attention in late stages."
+  chips:
+    a2000l:
+    - variant: fastvit_t8.apple_in1k
+      params_m: 4.03
+      fps_sampbench: 3178.05
+      files:
+        metadata.bin:
+          size: 230
+          sha256: 80278f13f07c85219c0ac030308e63b831f2a4683ad60191f5676b0297c39dd6
+        weight_0.bin:
+          size: 11020768
+          sha256: 697a17096b98956518621b4bcde223b7029b000b539dc3148e02647bbf616f42
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 75524
+          sha256: 77c8e09be23c8e13a16d4823cada4781b73c59c303cd9122eb71a2487c5c06d8
+        rvv_lib.bin:
+          size: 163840
+          sha256: 33446912c2c8c17776bd0dc6c1f029b4f977c30378e127696992122611c5a984
+      validation:
+        method: board package vs upstream ONNX (onnxruntime FP32) per-tensor, ImageNet-1k val 100 imgs seed 0
+        min_cosine: 0.999947
+        max_mae: 0.027121
+        result: PASS
+    - variant: fastvit_s12.apple_in1k
+      params_m: 9.47
+      fps_sampbench: 2375.73
+      files:
+        metadata.bin:
+          size: 231
+          sha256: 6b7c58c188c09d5f018005e978ad2dc9a6ac605268de7550f7d40119b4e821cd
+        weight_0.bin:
+          size: 22969920
+          sha256: 31b4b08503d94e16a315bfacf5d31b104a10a79fb7d737dfc2915e41abedc54a
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 94096
+          sha256: 710f2cdcba8895da866cfd92aefcc6f90dc131d7196570c04ec524b3e52180a1
+        rvv_lib.bin:
+          size: 163840
+          sha256: 33446912c2c8c17776bd0dc6c1f029b4f977c30378e127696992122611c5a984
+      validation:
+        method: board package vs upstream ONNX (onnxruntime FP32) per-tensor, ImageNet-1k val 100 imgs seed 0
+        min_cosine: 0.999978
+        max_mae: 0.019108
+        result: PASS
+    - variant: fastvit_sa12.apple_in1k
+      params_m: 11.58
+      fps_sampbench: 2041.97
+      files:
+        metadata.bin:
+          size: 232
+          sha256: f6cd271ca1e24ea1141e951fd47c5d23b309638ae233932f97143d7e0de9a4ef
+        weight_0.bin:
+          size: 27185024
+          sha256: bfc9174f605efdd74d47e3e1af1427d3c4311945d25edef546e630c4de24d26a
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 123392
+          sha256: 7cc5206f49bf5c870de5732c4b8f7740a4e5ed3d58d1ac8e9e2d08b2f5ecebda
+        rvv_lib.bin:
+          size: 163840
+          sha256: cf9202a98429c101047f82a2b110e595889239d8eebafe743e7d7fc89d342bd3
+      validation:
+        method: board package vs upstream ONNX (onnxruntime FP32) per-tensor, ImageNet-1k val 100 imgs seed 0
+        min_cosine: 0.999979
+        max_mae: 0.019052
+        result: PASS
+    - variant: fastvit_ma36.apple_in1k
+      params_m: 44.07
+      fps_sampbench: 685.60
+      files:
+        metadata.bin:
+          size: 232
+          sha256: 9db871add7d037e0efab35fbe17337661f87fdc3b564a2b3915925b8c8bc1efb
+        weight_0.bin:
+          size: 101039520
+          sha256: 34c7fc9ac24df6472f31eb6f93e2e5a41fc3178b514fc8937aaad74049722864
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 323120
+          sha256: 29c14d8d0543fa0513cbb567b842561bce82b54851a9d1c1d9a5d96f71b6abc1
+        rvv_lib.bin:
+          size: 163840
+          sha256: cf9202a98429c101047f82a2b110e595889239d8eebafe743e7d7fc89d342bd3
+      validation:
+        method: board package vs upstream ONNX (onnxruntime FP32) per-tensor, ImageNet-1k val 100 imgs seed 0
+        min_cosine: 0.999897
+        max_mae: 0.018542
+        result: PASS

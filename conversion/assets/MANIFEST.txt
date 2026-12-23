@@ -1,0 +1,18 @@
+# conversion assets — upstream checkpoints and exported ONNX
+#
+# The .pt checkpoints and .onnx files below ARE stored in Git so the repo is
+# self-contained: conversion -> compile -> board test can be reproduced from
+# this repository alone. Sizes and SHA256 are listed for verification
+# (checked by tools/verify_assets.py). The ONNX can also be regenerated
+# from the .pt with ../export_onnx_yolo.py.
+#
+# file                                  size        sha256
+# ------------------------------------  ----------  ----------------------------------------------------------------
+pt/fastvit_ma36.apple_in1k.safetensors  176808584   b1a3238d9f43f73e1de60b8c7aa3d182fcba8a45a0467a403662874e0d924df7
+pt/fastvit_s12.apple_in1k.safetensors   38121584    bd52a9434413a18b69fa0a308813507d2614612afd7eec6cdf33e5ad4f684abe
+pt/fastvit_sa12.apple_in1k.safetensors  46522920    4c41bc351018c691167b661e3bb03bcd713a2915ef7128e118877ca0ca5b5afa
+pt/fastvit_t8.apple_in1k.safetensors    16266976    345af83ed1a7eee2ed322eb327895efd2a2a06c604272dbac92432adc61af889
+onnx/fastvit_ma36.apple_in1k.onnx       176123453   84ef4be6672a12b55e56b989f2332ccc0122aad2264c1c1069b2210fd3b51028
+onnx/fastvit_s12.apple_in1k.onnx        37758466    9b062e135a8414d85bc6b1ad9c027cd16e1e556324c8fdff18b4de43785cac09
+onnx/fastvit_sa12.apple_in1k.onnx       46253005    9ce276aaafdfcb002899203d0b5706f1dd3b454c989b59bf4b3e6a8bdded48cd
+onnx/fastvit_t8.apple_in1k.onnx         16025320    391bf105f85392d28b9f4d62bdd0645e683a8c944c13f5f775477ec77042bf16

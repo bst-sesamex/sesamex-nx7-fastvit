@@ -1,0 +1,6 @@
+-> Classification top5:
+  goldfish                       id=  1  p=0.8459
+  rubber_eraser                  id=767  p=0.0010
+  hummingbird                    id= 94  p=0.0009
+  anemone_fish                   id=393  p=0.0008
+  jack-o'-lantern                id=607  p=0.0007
