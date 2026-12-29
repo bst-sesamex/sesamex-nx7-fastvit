@@ -2,7 +2,7 @@ English | [简体中文](./README.md)
 
 # benchmarks — On-board FPS
 
-> FastViT image classification FPS measured on NX-7100-D032-L.
+> FastViT image classification FPS measured on NX-7100-D032-M.
 
 ## Measured FPS
 

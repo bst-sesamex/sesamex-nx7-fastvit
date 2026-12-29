@@ -2,7 +2,7 @@ English | [简体中文](./README.md)
 
 # conversion — model compilation
 
-> timm safetensors → ONNX → BSTNNX FP16 via the docker toolchain, target chip **NX-7100-D032-L**.
+> timm safetensors → ONNX → BSTNNX FP16 via the docker toolchain, target chip **NX-7100-D032-M**.
 
 ```
 .safetensors --export_onnx_fastvit.py--> .onnx --compile.sh (docker bst_run)--> model/a2000l/<variant>/

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compile fastvit ONNX models to BSNN FP16 packages for NX-7100-D032-L with the
+# Compile fastvit ONNX models to BSNN FP16 packages for NX-7100-D032-M with the
 # BST AI toolchain docker image (bst_ai_tools:2.2.0-a2000l, compile-only).
 #
 # Usage:

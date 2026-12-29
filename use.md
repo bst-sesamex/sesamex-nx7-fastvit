@@ -3,7 +3,7 @@
 # use — 目录说明
 
 1. `model/`
-   - NX-7100-D032-L BSTNNX FP16 编译产物，共 4 个包，每包 5 个文件
+   - NX-7100-D032-M BSTNNX FP16 编译产物，共 4 个包，每包 5 个文件
 2. `runtime/`
    - 板端部署工程：`cpp/` 为 CMake C++ demo，`python/` 为 ctypes 直调 libbsnnrt 的 Python demo
 3. `conversion/`

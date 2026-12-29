@@ -2,7 +2,7 @@
 
 # runtime — On-board demos
 
-> Target chip **NX-7100-D032-L**. The C++ and Python demos share the same model packages.
+> Target chip **NX-7100-D032-M**. The C++ and Python demos share the same model packages.
 
 | directory | description |
 |---|---|

@@ -2,7 +2,7 @@
 
 # conversion — 模型编译
 
-> 流程：timm safetensors 导出 ONNX，再经 docker 工具链编译为 BSTNNX FP16，目标芯片 **NX-7100-D032-L**。
+> 流程：timm safetensors 导出 ONNX，再经 docker 工具链编译为 BSTNNX FP16，目标芯片 **NX-7100-D032-M**。
 
 ```
 .safetensors --export_onnx_fastvit.py--> .onnx --compile.sh (docker bst_run)--> model/a2000l/<variant>/

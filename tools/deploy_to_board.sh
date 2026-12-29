@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Push the runtime + model packages + test data of this repository to an
-# NX-7100-D032-L board and build the demo natively on it.
+# NX-7100-D032-M board and build the demo natively on it.
 #
 # Usage:
 #   bash tools/deploy_to_board.sh <board-ip> <root-password> [a2000u|a2000l]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fastvit classification demo on BST NX-7100-D032-L (BSNN runtime via ctypes).
+"""fastvit classification demo on BST NX-7100-D032-M (BSNN runtime via ctypes).
 
 The compiled packages are the full classification graph export:
   output [1, 1000]  ImageNet logits; softmax / Top-K run here on CPU.

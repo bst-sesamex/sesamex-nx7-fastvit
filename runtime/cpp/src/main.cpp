@@ -1,7 +1,7 @@
 /*******************************************************************************
  * Copyright(c) Black Sesame Technologies Inc., All right reserved.
  *
- * fastvit classification deployment demo for BST NX-7100-D032-L.
+ * fastvit classification deployment demo for BST NX-7100-D032-M.
  *   ImageNet-1k 1000-class logits; softmax / Top-K on CPU.
  ******************************************************************************/
 

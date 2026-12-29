@@ -2,7 +2,7 @@ English | [简体中文](./README.md)
 
 # sesamex-nx7-fastvit
 
-FastViT image classification on BST **NX-7100-D032-L** — 4 BSTNNX FP16 compiled packages, verified on the board (C++ and Python demos).
+FastViT image classification on BST **NX-7100-D032-M** — 4 BSTNNX FP16 compiled packages, verified on the board (C++ and Python demos).
 
 - **Task**: single-label image classification, ImageNet-1k 1000 classes, top-5 probabilities; also widely used as a backbone for downstream tasks.
 - **Upstream**: timm (FastViT weights under Apple license, code Apache-2.0)
@@ -24,7 +24,7 @@ FastViT image classification on BST **NX-7100-D032-L** — 4 BSTNNX FP16 compile
 
 ## 2. Supported models and board FPS
 
-> Test conditions: NX-7100-D032-L, pure inference, batch 1; `bsnn-sampbench -l 1000 -p 4`.
+> Test conditions: NX-7100-D032-M, pure inference, batch 1; `bsnn-sampbench -l 1000 -p 4`.
 
 | Model | Params | FPS |
 |---|---:|---:|
@@ -93,11 +93,11 @@ Compile flags (all via `bst_run` command line; no yaml compile config on A2000):
 
 ## 6. Board test
 
-> Board environment: NX-7100-D032-L, Ubuntu 24.04 aarch64.
+> Board environment: NX-7100-D032-M, Ubuntu 24.04 aarch64.
 
 ### 6.1 C++ demo
 
-> Prerequisites on a fresh board: libbsnnrt (v1.5.7, `/usr/lib/libbsnnrt.so` + `/usr/include/bsnn/bsnn.h`) and OpenCV 4.x (auto-detected by cmake); both ship with the NX-7100-D032-L image.
+> Prerequisites on a fresh board: libbsnnrt (v1.5.7, `/usr/lib/libbsnnrt.so` + `/usr/include/bsnn/bsnn.h`) and OpenCV 4.x (auto-detected by cmake); both ship with the NX-7100-D032-M image.
 
 ```bash
 # deploy (host side, board IP/password as arguments)
@@ -133,7 +133,7 @@ bash tools/benchmark_all.sh a2000l 1000
 
 ## 7. Visual examples
 
-Input `test_data/sample.jpg`, model `fastvit_t8.apple_in1k`, measured on NX-7100-D032-L (top-1 goldfish 0.8463, C++/Python identical; top-5 overlay in the top-right corner):
+Input `test_data/sample.jpg`, model `fastvit_t8.apple_in1k`, measured on NX-7100-D032-M (top-1 goldfish 0.8463, C++/Python identical; top-5 overlay in the top-right corner):
 
 | | File |
 |---|---|

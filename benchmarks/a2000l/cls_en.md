@@ -6,7 +6,7 @@ English | [简体中文](./cls.md)
 | item | value |
 |---|---|
 | task | image classification, 4 variants (see FPS table) |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 256×256 RGB (per-variant see root README §2), batch 1 |
 | metric | FPS, pure inference, submit+wait, no pre/post-processing |

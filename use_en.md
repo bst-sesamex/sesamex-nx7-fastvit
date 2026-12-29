@@ -3,7 +3,7 @@
 # use — Directory guide
 
 1. `model/`
-   - NX-7100-D032-L BSTNNX FP16 packages, 4 packages with 5 files each
+   - NX-7100-D032-M BSTNNX FP16 packages, 4 packages with 5 files each
 2. `runtime/`
    - On-board deployment: `cpp/` is the CMake C++ demo, `python/` is the Python demo calling libbsnnrt via ctypes
 3. `conversion/`
